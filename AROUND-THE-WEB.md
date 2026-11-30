@@ -36,6 +36,7 @@ Official profiles, listings and resources for [Kitovo](https://www.kitovo.app) â
 - [I built a receipt generator that runs entirely in the browser (Dev.to)](https://dev.to/codermillat/i-built-a-receipt-generator-that-runs-entirely-in-the-browser-no-backend-no-signup-works-offline-1hil)
 - [Year-end receipt cleanup + 99 free templates (Dev.to)](https://dev.to/codermillat/year-end-receipt-cleanup-7-steps-i-run-before-december-plus-99-free-templates-i-just-open-sourced-3ke8)
 - [Kitovo vs Invoice Simple vs Zoho (LinkedIn)](https://www.linkedin.com/pulse/kitovo-vs-invoice-simple-zoho-which-one-should-small-business-use-awsmc/)
+- [Kitovo in The Six Best Accounting and Finance Tools for Small Business (Webbiquity)](https://webbiquity.com/cool-web-tools/the-six-best-accounting-and-finance-tools-for-small-business/)
 
 ## Founder â€” MD Millat Hosen
 
